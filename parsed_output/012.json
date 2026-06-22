@@ -1,0 +1,112 @@
+{
+    "candidate_name": null,
+    "email": "vikul.pawar@geca.ac.in",
+    "phone": "202321054868",
+    "location": "",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "AWS",
+        "Artificial Intelligence",
+        "Blockchain",
+        "C",
+        "Cloud Computing",
+        "Computer Vision",
+        "Cyber Security",
+        "Data Science",
+        "Database Management",
+        "Deep Learning",
+        "Devops",
+        "IOT",
+        "Machine Learning",
+        "Matlab",
+        "Microservices",
+        "Pedagogy",
+        "Project Management",
+        "Python",
+        "Research Methodology",
+        "Software Engineering",
+        "Teaching",
+        "c++"
+    ],
+    "education": [],
+    "experience": [],
+    "publications": [
+        {
+            "title": "Pattern Recognition",
+            "journal_conference": "Conference",
+            "year": "2020"
+        },
+        {
+            "title": "Revised Selected Papers ISBN: 978-981-16-0507-9 (eBook)",
+            "journal_conference": "Academic Publication",
+            "year": "2020"
+        },
+        {
+            "title": "https://link.springer.com/chapter/10.1007%2F978-981-16-0507-9_9",
+            "journal_conference": "Springer",
+            "year": "N/A"
+        },
+        {
+            "title": "Analytics Second International",
+            "journal_conference": "Academic Publication",
+            "year": "2019"
+        },
+        {
+            "title": "Conversation Model using BILSTM\u201d, in Journal of Technology",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "DIAGNOSIS USING DATA MINING TECHNIQUES\u201d, Journal For Basic Sciences Volume 24",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "2024 ISSN NO: 1006-8341",
+            "journal_conference": "Doi",
+            "year": "2024"
+        },
+        {
+            "title": "Fundus Photographic Images\u201d, Journal For Basic Sciences Volume-24",
+            "journal_conference": "Journal",
+            "year": "2024"
+        }
+    ],
+    "research_guidance": [],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "Hindi",
+        "Marathi",
+        "Tamil"
+    ],
+    "extracurricular_activities": [
+        "Committee",
+        "Coordinator"
+    ],
+    "subject_expertise": [
+        "Artificial Intelligence",
+        "Artificial Intelligence (AI)",
+        "Cloud Computing",
+        "Computer Engineering",
+        "Computer Network",
+        "Cyber Security",
+        "Data Mining",
+        "Data Science",
+        "Deep Learning",
+        "Machine Learning",
+        "Software Engineering"
+    ],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 8,
+    "research_guidance_count": 0,
+    "confidence_score": 0.37,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"100%\", \"publication_accuracy\": \"47%\", \"invalid_records_removed\": 9, \"confidence_score\": 0.37, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Published a Book-Chapter titled \\u201cAssisti...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Processing Techniques \\u2013 A Survey\\u201d in the...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Published a Book-Chapter titled \\u201cEducati...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Better Private Cloud Framework for Educa...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'A book published on the subject \\u201cElement...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Engineering students of Dr. Babasaheb Am...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Published a paper entitled \\u201cImplementati...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Published a paper entitled \\u201cEXPLORING RA...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Published a paper entitled \\u201cDeep Learnin...'\"]}",
+    "id": 28,
+    "original_filename": "Vjp.pdf"
+}

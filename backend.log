@@ -1,0 +1,213 @@
+INFO:     Will watch for changes in these directories: ['/Users/parthbole/Downloads/IEI']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [13828] using StatReload
+Starting FastAPI Backend Server on http://localhost:8000
+INFO:     Started server process [13832]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:51146 - "GET /candidates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51148 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51150 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51149 - "GET /candidates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51146 - "POST /upload HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'app/extractors/base_extractor.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13832]
+INFO:     Started server process [16045]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/academic.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16045]
+INFO:     Started server process [16060]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/academic.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16060]
+INFO:     Started server process [16068]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/experience.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16068]
+INFO:     Started server process [16070]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/publications.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16070]
+INFO:     Started server process [16094]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/main_extractor.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16094]
+INFO:     Started server process [16097]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/database/connection.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16097]
+INFO:     Started server process [16100]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/database/crud.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16100]
+WARNING:  StatReload detected changes in 'app/models/schemas.py'. Reloading...
+INFO:     Started server process [16128]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [16130]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/models/schemas.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16130]
+INFO:     Started server process [16132]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:51390 - "GET /health HTTP/1.1" 200 OK
+Failed to clear database records: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file 1646068417831.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file 1692682240abdul_rahman.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file 20200608Reshma.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file 638373082204430805_CV Dr Pavitra Singh.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file 806.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file A5CSE00T80.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file CV_HarishPhuleria.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file CV_Ramesh_Chandra.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file CV_Udhayakumar_Social_Work.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file INF010008.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file SureshN.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file Vjp.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file iit_1382372862.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file my_profile.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file resume_db.pdf: no such table: candidates
+Error saving candidate to database: no such table: candidates
+Batch parse failed for file upkResume.pdf: no such table: candidates
+INFO:     127.0.0.1:51393 - "POST /parse-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "POST /parse-all HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'app/extractors/section_classifier.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16132]
+INFO:     Started server process [16177]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:51425 - "POST /parse-all HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'app/extractors/section_classifier.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16177]
+INFO:     Started server process [16215]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/experience.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16215]
+INFO:     Started server process [16222]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/experience.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16222]
+INFO:     Started server process [16228]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/experience.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16228]
+INFO:     Started server process [16233]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/experience.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16233]
+INFO:     Started server process [16247]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/utils.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16247]
+INFO:     Started server process [16270]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/section_classifier.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16270]
+INFO:     Started server process [16273]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/base_extractor.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16273]
+INFO:     Started server process [16283]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/section_classifier.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16283]
+INFO:     Started server process [16286]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/extractors/base_extractor.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16286]
+INFO:     Started server process [16290]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.

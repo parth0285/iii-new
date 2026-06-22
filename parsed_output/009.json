@@ -1,0 +1,125 @@
+{
+    "candidate_name": null,
+    "email": "pudhayakumar@cutn.ac.in",
+    "phone": "+919942465604",
+    "location": "India",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "Curriculum Development",
+        "Research Methodology",
+        "Teaching"
+    ],
+    "education": [
+        {
+            "degree": "PhD",
+            "institution": "in Social Work Bharathidasan University Bharathidasan University Tiruchirappalli Tamil Nadu India . 2. M. Phil in Social Work Bharathidasan University Bharathidasan University Tiruchirappalli Tamil Nadu India 2008",
+            "passing_year": "2014",
+            "gpa": "N/A"
+        },
+        {
+            "degree": "MA",
+            "institution": "Social Work Urumu Dhanalakshmi College Tiruchirappalli Tamil Nadu India",
+            "passing_year": "2006",
+            "gpa": "N/A"
+        },
+        {
+            "degree": "BSc",
+            "institution": "Physics Bishop Heber College Bharathidasan University Tiruchirappalli Tamil Nadu . \uf0b7 Member Institutional Human Ethics Review Board Central University of Tamil",
+            "passing_year": "2003",
+            "gpa": "N/A"
+        }
+    ],
+    "experience": [
+        {
+            "designation": "Assistant Professor",
+            "organization": "Social Work, Central University of Tamil Nadu",
+            "start_date": "June 2016",
+            "end_date": "till date",
+            "is_teaching": true,
+            "description": "Thiruvarur, Tamil Nadu, India from 6th June 2016 to till date."
+        },
+        {
+            "designation": "Assistant Professor",
+            "organization": "Social Work, Central University of Tamil Nadu",
+            "start_date": "September 2016",
+            "end_date": "till date",
+            "is_teaching": true,
+            "description": "Nadu, India form 20th September 2016 to till date"
+        }
+    ],
+    "publications": [
+        {
+            "title": "Gerontological Mental Health in India",
+            "journal_conference": "Academic Publication",
+            "year": "2015"
+        },
+        {
+            "title": "Spirituality and Wellbeing among the",
+            "journal_conference": "Academic Publication",
+            "year": "2015"
+        },
+        {
+            "title": "The 2nd International Social Work Conference (Conference",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "Proceedings), Perpustakaan Negara Malaysia Cataloging- in- Publication:  Malaysia",
+            "journal_conference": "Proceedings",
+            "year": "N/A"
+        },
+        {
+            "title": "Mental Health and Wellbeing",
+            "journal_conference": "Academic Publication",
+            "year": "2013"
+        },
+        {
+            "title": "Older Persons Wellbeing and the Spiritual",
+            "journal_conference": "Academic Publication",
+            "year": "2013"
+        },
+        {
+            "title": "Spirituality and Quality of Life among the",
+            "journal_conference": "Academic Publication",
+            "year": "2012"
+        },
+        {
+            "title": "Spirituality and Its Approach towards",
+            "journal_conference": "Academic Publication",
+            "year": "2011"
+        },
+        {
+            "title": "Psychological Problems Faced by the",
+            "journal_conference": "Academic Publication",
+            "year": "2010"
+        },
+        {
+            "title": "Publishers, New Delhi, 2010",
+            "journal_conference": "Academic Publication",
+            "year": "2010"
+        }
+    ],
+    "research_guidance": [],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "Tamil"
+    ],
+    "extracurricular_activities": [
+        "Coordinator",
+        "NSS (National Service Scheme)"
+    ],
+    "subject_expertise": [],
+    "total_experience_years": 10.0,
+    "teaching_experience_years": 10.0,
+    "publication_count": 10,
+    "research_guidance_count": 0,
+    "confidence_score": 0.47,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"80%\", \"experience_accuracy\": \"66%\", \"publication_accuracy\": \"41%\", \"invalid_records_removed\": 15, \"confidence_score\": 0.47, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"Post Graduate flag detected but no PG degree details in education list\", \"Experience: No valid designation found in line: 'Tamil Nadu, Thiruvarur, Tamil Nadu, Indi...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Mental Health and Ageing: Global Perspec...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Hauppauge, New York....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'among Older Persons: Gerontological Soci...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Work and Mental Health- Areas of Practic...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Sage Publishers, New Delhi, India, Pp. 1...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Imperative. In: Scientific Writing and P...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Publications, Bangalore, India, Pp. 54- ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Elderly. In: Professional Social Work \\u2013 ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Research and Extension\\u201d, Authors Press, ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Geriatric Care \\u2013An Innovation in Care Gi...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Social Work \\u2013 Best Practices and Innovat...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Authors Press, New Delhi....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'HIV/AIDS Patients when Administered Anti...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Social Work in India \\u2013 Contributions to ...'\"]}",
+    "id": 25,
+    "original_filename": "CV_Udhayakumar_Social_Work.pdf"
+}

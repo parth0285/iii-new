@@ -1,0 +1,124 @@
+{
+    "candidate_name": null,
+    "email": "sartaj.hasan@iitjammu.ac.in",
+    "phone": "+919119125711",
+    "location": "INDIA, Jammu",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "C",
+        "Teaching"
+    ],
+    "education": [
+        {
+            "degree": "PhD",
+            "institution": "Mathematics",
+            "passing_year": "2010",
+            "gpa": "N/A"
+        },
+        {
+            "degree": "MSc",
+            "institution": "Mathematics University Aligarh Muslim University Aligarh India. Percentage 85% with First Position . Graduation June",
+            "passing_year": "2001",
+            "gpa": "N/A"
+        },
+        {
+            "degree": "BSc",
+            "institution": "University M.J.P. Rohilkhand University Barielly India. Percentage 75.8% with First Position in my college . Graduation June",
+            "passing_year": "1999",
+            "gpa": "N/A"
+        }
+    ],
+    "experience": [
+        {
+            "designation": "Teaching Assistant",
+            "organization": "Mathematics, Indian Institute of Technology Bombay, India, July",
+            "start_date": "2003",
+            "end_date": "February 2007",
+            "is_teaching": true,
+            "description": "2003- February 2007."
+        }
+    ],
+    "publications": [
+        {
+            "title": "of permutation polynomials",
+            "journal_conference": "Ieee",
+            "year": "N/A"
+        },
+        {
+            "title": "679 - 691, 2022",
+            "journal_conference": "Academic Publication",
+            "year": "2022"
+        },
+        {
+            "title": "Cryptography, Vol. 89, pp. 2627- 2636, 2021",
+            "journal_conference": "Academic Publication",
+            "year": "2021"
+        },
+        {
+            "title": "Discrete Applied Mathematics",
+            "journal_conference": "Academic Publication",
+            "year": "2021"
+        },
+        {
+            "title": "Codes and Cryptography",
+            "journal_conference": "Academic Publication",
+            "year": "2021"
+        },
+        {
+            "title": "and Communication",
+            "journal_conference": "Academic Publication",
+            "year": "2018"
+        },
+        {
+            "title": "Discrete Applied Mathematics",
+            "journal_conference": "Academic Publication",
+            "year": "2017"
+        },
+        {
+            "title": "Linear Algebra and its Applications",
+            "journal_conference": "Academic Publication",
+            "year": "2015"
+        },
+        {
+            "title": "Mathematics, 338, pp. 1493-1500, 2015",
+            "journal_conference": "Academic Publication",
+            "year": "2015"
+        },
+        {
+            "title": "in Proceedings of SEquences and Their Applications - SETA 2012",
+            "journal_conference": "Proceedings",
+            "year": "2012"
+        },
+        {
+            "title": "Eds., Lecture Notes in Computer Science",
+            "journal_conference": "Springer",
+            "year": "2012"
+        }
+    ],
+    "research_guidance": [
+        {
+            "degree_level": "Research Supervisor / Guide",
+            "student_count": 0,
+            "details": "Acted as Research Supervisor / Guide."
+        }
+    ],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "English"
+    ],
+    "extracurricular_activities": [],
+    "subject_expertise": [],
+    "total_experience_years": 3.7,
+    "teaching_experience_years": 3.7,
+    "publication_count": 11,
+    "research_guidance_count": 1,
+    "confidence_score": 0.42,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"100%\", \"experience_accuracy\": \"16%\", \"publication_accuracy\": \"50%\", \"invalid_records_removed\": 16, \"confidence_score\": 0.42, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"Experience: Invalid start date 'February 01, 2018' in line: 'India, February 01, 2018 - till date....'\", \"Experience: Invalid start date 'July 01, 2014' in line: 'India, July 01, 2014 - January 31, 2018....'\", \"Experience: Invalid start date 'July 01, 2010' in line: 'India, July 01, 2010 - June 30, 2014....'\", \"Experience: Invalid start date 'September 08, 2011' in line: 'September 08, 2011 - December 31, 2012....'\", \"Experience: Invalid start date 'February 28, 2007' in line: 'India, February 28, 2007 - June 30, 2010...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '1. (with M. Pal and P. Stanica) The c-di...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '2. (with M. Pal and P. Stanica) Boomeran...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '3. (with N. Fernando and M. Pal) Dembows...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '4. (with M. Pal, C. Riera and P. Stanica...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '5. (with D. Panario and Q. Wang) Nonline...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '6. (with S. K. Bishoi and H. K. Haran) A...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '7. (with S. D. Cohen, D. Panario and Q. ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '8. (with P. Beelen and S. R. Ghorpade) L...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '9. (with D. Panario and Q. Wang) Word-or...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '10. (with S. R. Ghorpade and M. Kumari) ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Linear Feedback Shift Registers, Designs...'\"]}",
+    "id": 17,
+    "original_filename": "1646068417831.pdf"
+}

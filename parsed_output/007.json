@@ -1,0 +1,67 @@
+{
+    "candidate_name": null,
+    "email": "phuleria@iitb.ac.in",
+    "phone": "+912225765851",
+    "location": "Los Angeles, USA",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "C",
+        "Mentoring",
+        "Teaching"
+    ],
+    "education": [],
+    "experience": [],
+    "publications": [
+        {
+            "title": "Analysis and Remediation of Environmental Pollutants",
+            "journal_conference": "Springer",
+            "year": "N/A"
+        },
+        {
+            "title": "Water Science and Technology Library",
+            "journal_conference": "Springer",
+            "year": "N/A"
+        },
+        {
+            "title": "Singapore, 82, 157-164, 2018",
+            "journal_conference": "Academic Publication",
+            "year": "2018"
+        }
+    ],
+    "research_guidance": [
+        {
+            "degree_level": "PhD",
+            "student_count": 10,
+            "details": "Guided 10 PhD students/projects."
+        },
+        {
+            "degree_level": "M.Tech",
+            "student_count": 11,
+            "details": "Guided 11 M.Tech students/projects."
+        }
+    ],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "English"
+    ],
+    "extracurricular_activities": [
+        "Committee",
+        "Coordinator"
+    ],
+    "subject_expertise": [
+        "Machine Learning (ML)"
+    ],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 3,
+    "research_guidance_count": 21,
+    "confidence_score": 0.36,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"100%\", \"publication_accuracy\": \"42%\", \"invalid_records_removed\": 4, \"confidence_score\": 0.36, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\", \"Publication: Rejected publication missing both Year and Journal/Conference: '1. Yadav S, Phuleria HC. Oxidative poten...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'to assess PM toxicity, in Gupta T, Singh...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '2. Singh V, Phuleria HC, Chandel MK. Gre...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'plants based on sequential batch reactor...'\"]}",
+    "id": 23,
+    "original_filename": "CV_HarishPhuleria.pdf"
+}

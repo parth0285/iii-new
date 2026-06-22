@@ -1,0 +1,134 @@
+{
+    "candidate_name": null,
+    "email": "chiranjeev@iitism.ac.in",
+    "phone": "+913262235489",
+    "location": "Jharkhand, India",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "Agile",
+        "Artificial Intelligence",
+        "Blockchain",
+        "C",
+        "Computer Networks",
+        "Data Analysis",
+        "Data Science",
+        "Database Management",
+        "Hadoop",
+        "IOT",
+        "Internet Of Things",
+        "Java",
+        "Latex",
+        "Machine Learning",
+        "Operating Systems",
+        "Python",
+        "Software Engineering",
+        "Teaching",
+        "c++"
+    ],
+    "education": [
+        {
+            "degree": "PhD",
+            "institution": "MNNIT Allahabad under University of Allahabad India",
+            "passing_year": "2006",
+            "gpa": "N/A"
+        },
+        {
+            "degree": "ME",
+            "institution": "Motilal Nehru Regional Engineering College presently MNNIT Allahabad India University of Allahabad",
+            "passing_year": "2001",
+            "gpa": "N/A"
+        },
+        {
+            "degree": "BE",
+            "institution": "Dayananda Sagar College of Engineering Bangalore India University of Bangalore",
+            "passing_year": "1997",
+            "gpa": "N/A"
+        }
+    ],
+    "experience": [],
+    "publications": [
+        {
+            "title": "Communication (ICIC2 2016)\u201d, 18-19 February 2016",
+            "journal_conference": "Academic Publication",
+            "year": "2016"
+        },
+        {
+            "title": "2014)\u201d, 15-17 November 2014",
+            "journal_conference": "Academic Publication",
+            "year": "2014"
+        },
+        {
+            "title": "Systems & Computer Networks (ISCON-2012)\u201d, 03-04 March 2012",
+            "journal_conference": "Academic Publication",
+            "year": "2012"
+        },
+        {
+            "title": "Applications (SEA-2011)\u201d, Singapore",
+            "journal_conference": "Academic Publication",
+            "year": "2011"
+        },
+        {
+            "title": "Technology (ICCCT-2011)\u201d, MNNIT Allahabad",
+            "journal_conference": "Academic Publication",
+            "year": "2011"
+        },
+        {
+            "title": "Technology (ICCCT-2010)\u201d, MNNIT Allahabad",
+            "journal_conference": "Academic Publication",
+            "year": "2010"
+        },
+        {
+            "title": "Intelligent Applications (INDIA) \u2013 2015\u201d, 8-9 January 2005",
+            "journal_conference": "Academic Publication",
+            "year": "2015"
+        }
+    ],
+    "research_guidance": [
+        {
+            "degree_level": "PhD",
+            "student_count": 21,
+            "details": "Guided 21 PhD students/projects."
+        },
+        {
+            "degree_level": "M.Tech",
+            "student_count": 69,
+            "details": "Guided 69 M.Tech students/projects."
+        }
+    ],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "Tamil"
+    ],
+    "extracurricular_activities": [
+        "Committee",
+        "Coordinator"
+    ],
+    "subject_expertise": [
+        "Algorithms",
+        "Artificial Intelligence",
+        "Artificial Intelligence (AI)",
+        "Computer \nEngineering",
+        "Computer Networks",
+        "Data \nScience",
+        "Data Mining",
+        "Data Structures",
+        "Database Systems",
+        "Machine Learning",
+        "Operating Systems",
+        "Software \nEngineering",
+        "Web Technologies"
+    ],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 7,
+    "research_guidance_count": 90,
+    "confidence_score": 0.32,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"100%\", \"experience_accuracy\": \"0%\", \"publication_accuracy\": \"29%\", \"invalid_records_removed\": 18, \"confidence_score\": 0.32, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"Experience: Invalid start date 'December 26, 2023' in line: 'Technology (ISM), Dhanbad, India, from D...'\", \"Publication: Rejected non-publication line: '1. Reviewer in a Connection Science Jour...'\", \"Publication: Rejected non-publication line: '2. Reviewer in an IEEE Transactions on N...'\", \"Publication: Rejected non-publication line: '3. Reviewer in an International Journal ...'\", \"Publication: Rejected non-publication line: '4. Reviewer in \\u201c1st International Confer...'\", \"Publication: Rejected non-publication line: '5. Reviewer in an International Journal ...'\", \"Publication: Rejected non-publication line: '6. Reviewer in \\u201c2nd International Confer...'\", \"Publication: Rejected non-publication line: '7. Reviewer in \\u201c7th National Conference ...'\", \"Publication: Rejected non-publication line: '8. Reviewer in an \\u201c2nd Annual Internatio...'\", \"Publication: Rejected non-publication line: '9. Reviewer in an \\u201cIEEE International Co...'\", \"Publication: Rejected non-publication line: '10. Reviewer in an \\u201cIEEE International C...'\", \"Publication: Rejected non-publication line: '11. Reviewer in an International Journal...'\", \"Publication: Rejected non-publication line: '12. Reviewer in a Journal of Tata Search...'\", \"Publication: Rejected non-publication line: '13. Reviewer in an International Journal...'\", \"Publication: Rejected non-publication line: '14. Reviewer in an Iranian Journal of El...'\", \"Publication: Rejected non-publication line: '15. Reviewer in \\u201c41st National Annual Co...'\", \"Publication: Rejected non-publication line: '16. Reviewer in an International Confere...'\", \"Publication: Rejected non-publication line: '17. Reviewer in an 2nd International Con...'\"]}",
+    "id": 21,
+    "original_filename": "806.pdf"
+}

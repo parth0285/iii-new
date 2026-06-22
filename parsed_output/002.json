@@ -1,0 +1,194 @@
+{
+    "candidate_name": null,
+    "email": "mohd.abdulrahman@mjcollege.ac.in",
+    "phone": "+919014516726",
+    "location": "",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": false,
+    "skills": [
+        "C",
+        "Date of Birth",
+        "Email Id",
+        "English",
+        "Father\u2019s Name",
+        "HYDERABAD",
+        "Hindi",
+        "Hobbies",
+        "Indian",
+        "Java",
+        "Languages Known",
+        "MOHD ABDUL KABEER",
+        "MOHD ABDUL RAHMAN",
+        "Male",
+        "Marital Status",
+        "Married",
+        "Mobile Number",
+        "Mohd.abdulrahman@mjcollege.ac.in",
+        "Muslim",
+        "Name",
+        "Nationality",
+        "PERSONAL DETAILS:",
+        "Page 3",
+        "Passport Number",
+        "Passport Validity till",
+        "Playing shuttel",
+        "Quest for continuous learning.",
+        "Religion",
+        "SQL",
+        "Self-sufficient",
+        "Sex",
+        "Teaching",
+        "Telugu",
+        "and Urdu",
+        "k4180609",
+        "reading books"
+    ],
+    "education": [],
+    "experience": [
+        {
+            "designation": "Assistant Professor",
+            "organization": "Computer Science & Engineering Department of Shadan",
+            "start_date": "OCTOBER 2014",
+            "end_date": "DEC 2016",
+            "is_teaching": true,
+            "description": "(JNTUH), Hyderabad, India from OCTOBER 2014 to DEC 2016."
+        },
+        {
+            "designation": "Assistant Professor",
+            "organization": "Computer Science & Engineering Department ofJB GROUP",
+            "start_date": "JANUARY 2017",
+            "end_date": "NOV 2017",
+            "is_teaching": true,
+            "description": "JANUARY 2017 to NOV 2017."
+        },
+        {
+            "designation": "Assistant Professor",
+            "organization": "Computer Science & Engineering Department of Shadan",
+            "start_date": "august 2018",
+            "end_date": "november 2020",
+            "is_teaching": true,
+            "description": "University (JNTUH), Hyderabad from august 2018 to november 2020"
+        }
+    ],
+    "publications": [],
+    "research_guidance": [],
+    "projects": [
+        {
+            "title": "MASTER DEGREE PROJECT",
+            "description": "MASTER DEGREE PROJECT"
+        },
+        {
+            "title": "DEFEATING SQL INJECTION",
+            "description": "DEFEATING SQL INJECTION"
+        },
+        {
+            "title": "BACHELOR DEGREE PROJECT",
+            "description": "BACHELOR DEGREE PROJECT"
+        },
+        {
+            "title": "ONLINE COURSE PORTAL FOR A CAMPUS",
+            "description": "ONLINE COURSE PORTAL FOR A CAMPUS"
+        },
+        {
+            "title": "PLATFORM",
+            "description": "PLATFORM"
+        },
+        {
+            "title": "JAVA",
+            "description": "JAVA"
+        },
+        {
+            "title": "SUBJECT TAUGHT:",
+            "description": "SUBJECT TAUGHT:"
+        },
+        {
+            "title": "Formal Language and Automata Theory",
+            "description": "Formal Language and Automata Theory"
+        },
+        {
+            "title": "C programming",
+            "description": "C programming"
+        },
+        {
+            "title": "Data structures",
+            "description": "Data structures"
+        },
+        {
+            "title": "Compiler Design",
+            "description": "Compiler Design"
+        },
+        {
+            "title": "Softwar testing",
+            "description": "Softwar testing"
+        },
+        {
+            "title": "Human computer Interaction",
+            "description": "Human computer Interaction"
+        },
+        {
+            "title": "DAA",
+            "description": "DAA"
+        },
+        {
+            "title": "STM",
+            "description": "STM"
+        },
+        {
+            "title": "PPL",
+            "description": "PPL"
+        },
+        {
+            "title": "Computer forensic",
+            "description": "Computer forensic"
+        },
+        {
+            "title": "Achievement",
+            "description": "Achievement"
+        },
+        {
+            "title": "Ratified faculty of jntuh",
+            "description": "Ratified faculty of jntuh"
+        },
+        {
+            "title": "Got award for excellence performance in results",
+            "description": "Got award for excellence performance in results"
+        }
+    ],
+    "certifications": [],
+    "languages": [
+        "29/7/2031",
+        "9014516726",
+        "And Urdu",
+        "Email Id",
+        "English",
+        "Hindi",
+        "Hobbies",
+        "Hyderabad",
+        "K4180609",
+        "Mobile Number",
+        "Mohd.Abdulrahman@Mjcollege.Ac.In",
+        "Page 3",
+        "Passport Number",
+        "Playing Shuttel",
+        "Reading Books",
+        "Telugu"
+    ],
+    "extracurricular_activities": [],
+    "subject_expertise": [
+        "Artificial Intelligence (AI)",
+        "Compiler Design",
+        "Data Structures",
+        "Machine Learning (ML)"
+    ],
+    "total_experience_years": 5.3,
+    "teaching_experience_years": 5.3,
+    "publication_count": 0,
+    "research_guidance_count": 0,
+    "confidence_score": 0.5,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"100%\", \"publication_accuracy\": \"100%\", \"invalid_records_removed\": 0, \"confidence_score\": 0.5, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\"]}",
+    "id": 18,
+    "original_filename": "1692682240abdul_rahman.pdf"
+}

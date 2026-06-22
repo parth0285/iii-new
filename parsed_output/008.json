@@ -1,0 +1,45 @@
+{
+    "candidate_name": null,
+    "email": "ramesh.chandra@ic.iitr.ac.in",
+    "phone": "+911332285743",
+    "location": "Roorkee, India",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "C",
+        "HTML",
+        "Teaching"
+    ],
+    "education": [],
+    "experience": [],
+    "publications": [],
+    "research_guidance": [
+        {
+            "degree_level": "PhD",
+            "student_count": 28,
+            "details": "Guided 28 PhD students/projects."
+        }
+    ],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "English"
+    ],
+    "extracurricular_activities": [
+        "Club",
+        "Committee",
+        "Sports"
+    ],
+    "subject_expertise": [],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 0,
+    "research_guidance_count": 28,
+    "confidence_score": 0.5,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"100%\", \"publication_accuracy\": \"100%\", \"invalid_records_removed\": 0, \"confidence_score\": 0.5, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\"]}",
+    "id": 24,
+    "original_filename": "CV_Ramesh_Chandra.pdf"
+}

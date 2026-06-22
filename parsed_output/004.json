@@ -1,0 +1,185 @@
+{
+    "candidate_name": null,
+    "email": "iitg2005@gmail.com",
+    "phone": "+919718126725",
+    "location": "India",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "C",
+        "Python",
+        "Teaching"
+    ],
+    "education": [],
+    "experience": [],
+    "publications": [
+        {
+            "title": "Thermal analysis of a",
+            "journal_conference": "Academic Publication",
+            "year": "2023"
+        },
+        {
+            "title": "Drying Technology",
+            "journal_conference": "Academic Publication",
+            "year": "2023"
+        },
+        {
+            "title": "A comparative analysis and",
+            "journal_conference": "Academic Publication",
+            "year": "2021"
+        },
+        {
+            "title": "Yadav, I.J., Singh, P., Chauhan, B.S., Abhinay, A., 2023. Experimental",
+            "journal_conference": "Academic Publication",
+            "year": "2023"
+        },
+        {
+            "title": "In the 9th International Symposium on Hydrogen",
+            "journal_conference": "Academic Publication",
+            "year": "N/A"
+        },
+        {
+            "title": "Renewable Energy and Materials (HEREM 2023) October 13",
+            "journal_conference": "Academic Publication",
+            "year": "2023"
+        },
+        {
+            "title": "ISSN: 1867-4941/ Print ISSN: 0930-8989",
+            "journal_conference": "Academic Publication",
+            "year": "2023"
+        },
+        {
+            "title": "B., 2023 Experimental",
+            "journal_conference": "Academic Publication",
+            "year": "2023"
+        },
+        {
+            "title": "International Symposium on Hydrogen Energy",
+            "journal_conference": "Academic Publication",
+            "year": "N/A"
+        },
+        {
+            "title": "Materials (HEREM 2023) October 13-14",
+            "journal_conference": "Academic Publication",
+            "year": "2023"
+        },
+        {
+            "title": "in Static Geometry",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "Thermofluids (pp",
+            "journal_conference": "Springer",
+            "year": "N/A"
+        },
+        {
+            "title": "15-7831-1_55 (978-981-15-7831-1)",
+            "journal_conference": "Academic Publication",
+            "year": "2020"
+        },
+        {
+            "title": "Study of agricultural product",
+            "journal_conference": "Academic Publication",
+            "year": "2020"
+        },
+        {
+            "title": "International Conference on Thermal Engineering and Management",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "Advances (ICTEMA-2020), 27-28 June 2020 Jalpaiguri Government",
+            "journal_conference": "Academic Publication",
+            "year": "2020"
+        },
+        {
+            "title": "Numerical study of the",
+            "journal_conference": "Academic Publication",
+            "year": "2019"
+        },
+        {
+            "title": "Conference (IMEC-2019) to from 29th November to 1st December 2019",
+            "journal_conference": "Conference",
+            "year": "2019"
+        },
+        {
+            "title": "Study of Granular",
+            "journal_conference": "Academic Publication",
+            "year": "2021"
+        },
+        {
+            "title": "https://doi.org/10.1007/978-981-15-7711-6_55",
+            "journal_conference": "Doi",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cNumerical study of gas-solid",
+            "journal_conference": "Academic Publication",
+            "year": "2020"
+        },
+        {
+            "title": "vortex reactor with spiral chimney\u201d",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "at Government college of Technology",
+            "journal_conference": "Academic Publication",
+            "year": "2020"
+        },
+        {
+            "title": "Singh, P., Purkayastha, R., Kalita, P., Mahanta, P., 2018. Development and",
+            "journal_conference": "Academic Publication",
+            "year": "2018"
+        },
+        {
+            "title": "bed in static geometry (RFBSG) dryer",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "Energy Conversion (WEC-2018), December 28-29",
+            "journal_conference": "Academic Publication",
+            "year": "2018"
+        },
+        {
+            "title": "Volume-I, 2010",
+            "journal_conference": "Academic Publication",
+            "year": "2010"
+        }
+    ],
+    "research_guidance": [
+        {
+            "degree_level": "PhD",
+            "student_count": 1,
+            "details": "Guided 1 PhD students/projects."
+        },
+        {
+            "degree_level": "M.Tech",
+            "student_count": 3,
+            "details": "Guided 3 M.Tech students/projects."
+        }
+    ],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "Tamil"
+    ],
+    "extracurricular_activities": [
+        "Coordinator",
+        "Sports"
+    ],
+    "subject_expertise": [],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 27,
+    "research_guidance_count": 4,
+    "confidence_score": 0.39,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"100%\", \"publication_accuracy\": \"57%\", \"invalid_records_removed\": 20, \"confidence_score\": 0.39, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'rotating fluidized bed dryer in static g...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'scale-up of a novel slit-less gas-solid ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'chimney versus conical chimney outlet. I...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'study of granular drying in a rotating f...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'investigation of a rapid rate cyclone ty...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'ISSN: 1867-4941/ Print ISSN: 0930-8989....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '19. Purkayastha, R., Singh, P., Mahapatr...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '2021. Experimental Investigation of Padd...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'drying in a slit-less rotating fluidized...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Engineering College, Jalpaiguri, West Be...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'hydrodynamics and heat transfer of a gas...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'static geometry dryer\\\". The 2nd Internat...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'at National Institute of Technology, Tir...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Food Material Drying in a Pilot-Scale Ro...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Geometry Dryer. In Recent Advances in Me...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Recent Trend in Thermal Sciences and Alt...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Coimbatore and National Institute of Tec...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'performance evaluation of an efficient a...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '28. Singh, P. And Agrawal, A. \\u201cBiodiesel...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Greenhouse Gas with Better Performance o...'\"]}",
+    "id": 20,
+    "original_filename": "638373082204430805_CV Dr Pavitra Singh.pdf"
+}

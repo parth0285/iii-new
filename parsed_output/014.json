@@ -1,0 +1,47 @@
+{
+    "candidate_name": null,
+    "email": "saroja@nitt.edu",
+    "phone": "0000-0002-7418",
+    "location": "Tamil Nadu, India",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "Blockchain",
+        "C",
+        "Curriculum Development",
+        "Deep Learning",
+        "IOT",
+        "Machine Learning",
+        "Python"
+    ],
+    "education": [],
+    "experience": [],
+    "publications": [],
+    "research_guidance": [],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "English",
+        "Tamil"
+    ],
+    "extracurricular_activities": [
+        "Coordinator"
+    ],
+    "subject_expertise": [
+        "Algorithms",
+        "Data \nStructures",
+        "Deep \nLearning",
+        "Machine Learning"
+    ],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 0,
+    "research_guidance_count": 0,
+    "confidence_score": 0.5,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"100%\", \"publication_accuracy\": \"100%\", \"invalid_records_removed\": 0, \"confidence_score\": 0.5, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\"]}",
+    "id": 30,
+    "original_filename": "my_profile.pdf"
+}

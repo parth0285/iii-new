@@ -1,0 +1,72 @@
+{
+    "candidate_name": null,
+    "email": "reshma.rabbani@rediffmail.com",
+    "phone": "+917712432961",
+    "location": "Govt",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "C",
+        "Teaching"
+    ],
+    "education": [],
+    "experience": [],
+    "publications": [
+        {
+            "title": "Literature in Humanities\u201d indexed",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "Reviewed( Refereed )  Journal Vol6",
+            "journal_conference": "Journal",
+            "year": "2018"
+        },
+        {
+            "title": "Publication: International Journal of Multidisciplinary Studies\" Vol",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "Literature and Translation",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "Studies (IJELR) Vol",
+            "journal_conference": "Academic Publication",
+            "year": "2016"
+        },
+        {
+            "title": "The Criterion: An International Journal in English",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        }
+    ],
+    "research_guidance": [
+        {
+            "degree_level": "PhD",
+            "student_count": 2001,
+            "details": "Guided 2001 PhD students/projects."
+        }
+    ],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "English",
+        "Hindi"
+    ],
+    "extracurricular_activities": [],
+    "subject_expertise": [],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 6,
+    "research_guidance_count": 2001,
+    "confidence_score": 0.37,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"100%\", \"publication_accuracy\": \"46%\", \"invalid_records_removed\": 7, \"confidence_score\": 0.37, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\", \"Publication: Rejected publication missing both Year and Journal/Conference: '\\uf0b7 Post Colonial World in V S Naipaul\\u2019s A...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '\\uf0b7 Ambivalence in V.S. Naipaul 's The Mys...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '06,June2017,ISSN:2348-1390(online)....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '\\uf0b7 The New Awakened Women: The Journey of...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '2349-9451(online)....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '\\uf0b7 Role of Modern Language Laboratories i...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '016),ISSN:0976-8165....'\"]}",
+    "id": 19,
+    "original_filename": "20200608Reshma.pdf"
+}

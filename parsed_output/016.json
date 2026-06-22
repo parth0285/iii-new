@@ -1,0 +1,263 @@
+{
+    "candidate_name": null,
+    "email": "uday@cse.iitb.ac.in",
+    "phone": "+912225767717",
+    "location": "Powai, Mumbai",
+    "linkedin": "",
+    "github": "https://github.com/rohanpadhye",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "C",
+        "HTML",
+        "Java",
+        "Oracle",
+        "Software Engineering",
+        "Teaching",
+        "c++"
+    ],
+    "education": [],
+    "experience": [
+        {
+            "designation": "Associate Professor",
+            "organization": "\u2212Department of Computer Science and Engineering, IIT Bombay. Assistant Professor (2001-2003),",
+            "start_date": "2003",
+            "end_date": "2009",
+            "is_teaching": true,
+            "description": "Associate Professor (2003 to 2009), Professor (since 2009)."
+        },
+        {
+            "designation": "Associate Professor",
+            "organization": "Associate Professor (2003 to 2009), Professor (since 2009).",
+            "start_date": "Apr 2016",
+            "end_date": "Apr 2019",
+            "is_teaching": true,
+            "description": "Head of the department from Apr 2016 to Apr 2019."
+        },
+        {
+            "designation": "Lecturer",
+            "organization": "Associate Professor (2003 to 2009), Professor (since 2009).",
+            "start_date": "1994",
+            "end_date": "1995",
+            "is_teaching": true,
+            "description": "\u2212Department of Computer Science, University of Pune. Lecturer (1994-1995), Reader (1995-2001)."
+        }
+    ],
+    "publications": [
+        {
+            "title": "and Bageshri Karkare",
+            "journal_conference": "Academic Publication",
+            "year": "2009"
+        },
+        {
+            "title": "of this book has been published by Ane books in 2013",
+            "journal_conference": "Academic Publication",
+            "year": "2013"
+        },
+        {
+            "title": "Handbook : Optimizations & Machine Code Generation.\u201d (2nd Ed.) CRC Press USA",
+            "journal_conference": "Academic Publication",
+            "year": "2007"
+        },
+        {
+            "title": "Machine Code Generation.\u201d (1st Ed.) CRC Press USA",
+            "journal_conference": "Academic Publication",
+            "year": "2002"
+        },
+        {
+            "title": "ACM Computing Surveys",
+            "journal_conference": "Academic Publication",
+            "year": "2025"
+        },
+        {
+            "title": "Science of Computer Programming",
+            "journal_conference": "Academic Publication",
+            "year": "2023"
+        },
+        {
+            "title": "gram Analysis: The Blind Men and the Elephant",
+            "journal_conference": "Academic Publication",
+            "year": "2021"
+        },
+        {
+            "title": "Scalable Abstraction for Points-to Analysis",
+            "journal_conference": "Transactions",
+            "year": "N/A"
+        },
+        {
+            "title": "42(2), May 2020",
+            "journal_conference": "Academic Publication",
+            "year": "2020"
+        },
+        {
+            "title": "49(2): 29:1-29:47",
+            "journal_conference": "Academic Publication",
+            "year": "2016"
+        },
+        {
+            "title": "In Defense of Soundiness: A Manifesto",
+            "journal_conference": "Academic Publication",
+            "year": "2015"
+        },
+        {
+            "title": "Software Practice and Experience 39(6): 611-639",
+            "journal_conference": "Academic Publication",
+            "year": "2009"
+        },
+        {
+            "title": "ACM Transactions on Programming Languages & Systems",
+            "journal_conference": "Transactions",
+            "year": "2007"
+        },
+        {
+            "title": "data \ufb02ow analysis",
+            "journal_conference": "Transactions",
+            "year": "N/A"
+        },
+        {
+            "title": "Computer Languages",
+            "journal_conference": "Academic Publication",
+            "year": "2003"
+        },
+        {
+            "title": "applications of graphs in compilers",
+            "journal_conference": "Journal",
+            "year": "2002"
+        },
+        {
+            "title": "SIGPLAN Notices, June 1999",
+            "journal_conference": "Academic Publication",
+            "year": "1999"
+        },
+        {
+            "title": "ACM Transactions on Programming Languages & Systems",
+            "journal_conference": "Transactions",
+            "year": "1994"
+        },
+        {
+            "title": "sible control \ufb02ow path segments",
+            "journal_conference": "Conference",
+            "year": "2019"
+        },
+        {
+            "title": "International Conference on Compiler Construction (CC 2018)",
+            "journal_conference": "Conference",
+            "year": "2018"
+        },
+        {
+            "title": "International Symposium on Memory Management (ISMM 2017)",
+            "journal_conference": "Academic Publication",
+            "year": "2017"
+        },
+        {
+            "title": "mation (LOPSTR 2016)",
+            "journal_conference": "Academic Publication",
+            "year": "2016"
+        },
+        {
+            "title": "using Generalized Points-to Graphs",
+            "journal_conference": "Academic Publication",
+            "year": "2016"
+        },
+        {
+            "title": "SRE International Symposium on Software Reliability Engineering (ISSRE) 2016: 173-184",
+            "journal_conference": "Academic Publication",
+            "year": "2016"
+        },
+        {
+            "title": "International Symposium on Software Reliability Engineering (ISSRE) 2015: 270-280",
+            "journal_conference": "Academic Publication",
+            "year": "2015"
+        },
+        {
+            "title": "Scalable Property Checking",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "tion and Analysis of Systems (TACAS) 2015: 101-115",
+            "journal_conference": "Academic Publication",
+            "year": "2015"
+        },
+        {
+            "title": "ACM SIGPLAN International Workshop on the State Of the Art in Java Program Anal",
+            "journal_conference": "Academic Publication",
+            "year": "N/A"
+        },
+        {
+            "title": "ysis (SOAP 2013)",
+            "journal_conference": "Academic Publication",
+            "year": "2013"
+        },
+        {
+            "title": "International Static Analysis Symposium (SAS 2012)",
+            "journal_conference": "Academic Publication",
+            "year": "2012"
+        },
+        {
+            "title": "International Workshop on GCC Research Opportunities (GROW 2011)",
+            "journal_conference": "Academic Publication",
+            "year": "2011"
+        },
+        {
+            "title": "points-to analysis using multi-dimensional bloom \ufb01lters",
+            "journal_conference": "Academic Publication",
+            "year": "N/A"
+        },
+        {
+            "title": "guages and Symposium (APLAS 2009)",
+            "journal_conference": "Academic Publication",
+            "year": "2009"
+        },
+        {
+            "title": "dural data \ufb02ow analysis: resurrecting the classical call strings method",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "on Compiler Construction (CC 2008), Budapest",
+            "journal_conference": "Academic Publication",
+            "year": "2008"
+        },
+        {
+            "title": "national Workshop on GCC for Research in Embedded Parallel Systems (GREPS\u201907) held in",
+            "journal_conference": "Academic Publication",
+            "year": "N/A"
+        },
+        {
+            "title": "ACM Computing Research Repository CoRR abs/cs/0611093",
+            "journal_conference": "Academic Publication",
+            "year": "2006"
+        }
+    ],
+    "research_guidance": [
+        {
+            "degree_level": "M.Tech",
+            "student_count": 40,
+            "details": "Guided 40 M.Tech students/projects."
+        }
+    ],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "English"
+    ],
+    "extracurricular_activities": [
+        "Committees"
+    ],
+    "subject_expertise": [
+        "Algorithms",
+        "Artificial Intelligence (AI)",
+        "Compiler Design",
+        "Software Engineering"
+    ],
+    "total_experience_years": 10.0,
+    "teaching_experience_years": 10.0,
+    "publication_count": 37,
+    "research_guidance_count": 40,
+    "confidence_score": 0.3,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"75%\", \"publication_accuracy\": \"45%\", \"invalid_records_removed\": 46, \"confidence_score\": 0.3, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\", \"Experience: Rejected experience due to Unknown/missing Organization\", \"Publication: Rejected publication missing both Year and Journal/Conference: '\\u2022 Excursions in Pointer Analysis....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Uday P. Khedker and Pritam M. Gharat. AC...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '\\u2022 Data Flow Analysis: Theory and Practic...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '1. Amitabha Sanyal and Uday P. Khedker. ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '2. Uday P. Khedker. Data Flow Analysis. ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '1. Anushri Jana, Uday P. Khedker Common ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '2. Komal Pathade, Uday P. Khedker. Compu...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '3. Swati Jaiswal, Uday P. Khedker, and A...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '4. Pritam Gharat, Uday P. Khedker, and A...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '5. Swati Jaiswal, Uday P. Khedker, and S...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Demand-Driven Analysis. Science of Compu...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '6. Vini Kanvar, Uday P. Khedker. Heap Ab...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '7. Benjamin Livshits, Manu Sridharan, Ya...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Bor-Yuh Evan Chang, Samuel Z. Guyer, Uda...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '8. Aditya Kanade, Amitabha Sanyal, and U...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '9. Uday P. Khedker, Amitabha Sanyal, and...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '10. Bageshri Sathe and Uday P. Khedker. ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '11. Uday P. Khedker, D. M. Dhamdhere, an...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '12. Rahul Joshi, Uday P. Khedker, Vinay ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '13. Uday P. Khedker and D. M. Dhamdhere....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '14. Uday P. Khedker and D. M. Dhamdhere....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '1. Komal Pathade, Uday P. Khedker. Path-...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '2. Komal Pathade, Uday P. Khedker. Compu...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '3. Vini Kanvar, Uday P. Khedker. \\u201cWhat\\u2019s...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '4. Anushri Jana, Uday Khedker, Advaita D...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Checking By Transforming Programs With A...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '5. Pritam M. Gharat, Uday P. Khedker, Al...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '6. Tukaram Muske, Uday P. Khedker. Cause...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '7. Tukaram Muske, Uday P. Khedker. Ef\\ufb01ci...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '8. Shrawan Kumar, Amitabha Sanyal, Uday ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '9. Rohan Padhye and Uday P. Khedker. Int...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'The resulting tool is called VASCO and i...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'https://github.com/rohanpadhye/vasco....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '10. Uday P. Khedker, Alan Mycroft, and P...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'An GCC based implementation called LFCPA...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'http://www.cse.iitb.ac.in/grc/index.php?...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '11. Uday P. Khedker and Ankita Mathur. s...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'An initial version of the implementation...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'http://www.cse.iitb.ac.in/grc/index.php?...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '12. Rupesh Nasre, Kaushik Ranjan, R. Gov...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '13. Uday Khedker and Bageshri Sathe. Ef\\ufb01...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '14. Sameera Deshpande and Uday P. Khedke...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '1. Aditya Kanade, Amitabha Sanyal, Uday ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'across Program Transformations. ACM Comp...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '2. Amey Karkare, Amitabha Sanyal, and Ud...'\"]}",
+    "id": 32,
+    "original_filename": "upkResume.pdf"
+}

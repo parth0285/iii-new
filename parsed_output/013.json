@@ -1,0 +1,287 @@
+{
+    "candidate_name": null,
+    "email": "asarkar@iitbbs.ac.in",
+    "phone": "+916742306356",
+    "location": "",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "Data Analysis"
+    ],
+    "education": [],
+    "experience": [],
+    "publications": [
+        {
+            "title": "International Journal of Water Resources and Environmental Engineering",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "Journal of Hydraulic Engineering",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "International Journal of Sediment Research",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "International Journal of Water Resources and Environmental Engineering",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "Journal of Hydroinformatics",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "Journal of The Institution of Engineers (India): Series A",
+            "journal_conference": "Springer",
+            "year": "N/A"
+        },
+        {
+            "title": "Water Resources Research",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "Academy Proceedings in Engineering Sciences",
+            "journal_conference": "Springer",
+            "year": "N/A"
+        },
+        {
+            "title": "Recent Trends in Civil Engineering and Technology",
+            "journal_conference": "Academic Publication",
+            "year": "N/A"
+        },
+        {
+            "title": "Environmental Fluid Mechanics",
+            "journal_conference": "Springer",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cReview on local scour due to jets.\u201d International Journal of",
+            "journal_conference": "Journal",
+            "year": "2004"
+        },
+        {
+            "title": "\u201cScour holes downstream of aprons caused by sluices.\u201d",
+            "journal_conference": "Academic Publication",
+            "year": "2005"
+        },
+        {
+            "title": "of Institute of Civil Engineers",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cScour downstream of an apron due to submerged",
+            "journal_conference": "Academic Publication",
+            "year": "2006"
+        },
+        {
+            "title": "horizontal jets.\u201d Journal of Hydraulic Engineering",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cResponse of velocity and turbulence in submerged wall jets",
+            "journal_conference": "Academic Publication",
+            "year": "2006"
+        },
+        {
+            "title": "an apron.\u201d Journal of Fluid Mechanics",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cEffect of upward seepage on scour and flow downstream",
+            "journal_conference": "Academic Publication",
+            "year": "2007"
+        },
+        {
+            "title": "of an apron due to submerged jets.\u201d Journal of Hydraulic Engineering",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cEffect of seepage on scour due to submerged jets and",
+            "journal_conference": "Academic Publication",
+            "year": "2007"
+        },
+        {
+            "title": "resulting flow field.\u201d Journal of Hydraulic Research",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cComputation of Reynolds and boundary shear stress in",
+            "journal_conference": "Academic Publication",
+            "year": "2007"
+        },
+        {
+            "title": "submerged jets on rough boundaries.\u201d Journal of Hydro-Environment Research",
+            "journal_conference": "Elsevier",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cCharacteristics of turbulent flow in submerged jumps on",
+            "journal_conference": "Academic Publication",
+            "year": "2008"
+        },
+        {
+            "title": "rough beds.\u201d Journal of Engineering Mechanics",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cCharacteristics of submerged jets in an evolving scour hole",
+            "journal_conference": "Academic Publication",
+            "year": "2008"
+        },
+        {
+            "title": "downstream of an apron.\u201d Journal of Engineering Mechanics",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cVortex excited transverse surface waves in an array of randomly placed",
+            "journal_conference": "Academic Publication",
+            "year": "2012"
+        },
+        {
+            "title": "circular cylinders.\u201d Journal of Hydraulic Engineering",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cCharacteristics of turbulent flow around submerged",
+            "journal_conference": "Academic Publication",
+            "year": "2011"
+        },
+        {
+            "title": "structures subjected to shallow submergence over plane bed.\u201d Journal of Fluids and",
+            "journal_conference": "Journal",
+            "year": "N/A"
+        },
+        {
+            "title": "Elsevier (In Press)",
+            "journal_conference": "Elsevier",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cHydraulics of backward facing step with transition.\u201d",
+            "journal_conference": "Academic Publication",
+            "year": "2012"
+        },
+        {
+            "title": "\u201cTurbulent flow in submerged jumps over smooth and rough beds.\u201d",
+            "journal_conference": "Academic Publication",
+            "year": "2012"
+        },
+        {
+            "title": "\u201cDownstream scour due to submerged jets: A review.\u201d",
+            "journal_conference": "Academic Publication",
+            "year": "2002"
+        },
+        {
+            "title": "Water Resources and Ocean Engineering",
+            "journal_conference": "Conference",
+            "year": "2002"
+        },
+        {
+            "title": "\u201cLocal scour downstream of an apron caused by submerged",
+            "journal_conference": "Academic Publication",
+            "year": "2005"
+        },
+        {
+            "title": "horizontal jet.\u201d Second International Conference on Scour and Erosion",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cScour hole characteristics downstream of an apron due to",
+            "journal_conference": "Academic Publication",
+            "year": "2005"
+        },
+        {
+            "title": "submerged horizontal jets.\u201d National Conference on Advances in Water Engineering For",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "Sustainable Development",
+            "journal_conference": "Academic Publication",
+            "year": "2005"
+        },
+        {
+            "title": "\u201cTurbulent flow in submerged jumps on rough beds.\u201d",
+            "journal_conference": "Academic Publication",
+            "year": "2006"
+        },
+        {
+            "title": "Second International Conference on Application of Fluid Mechanics in Industry and",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "\u201cSimulation of turbulent flow in submerged jumps on smooth and rough",
+            "journal_conference": "Academic Publication",
+            "year": "2011"
+        },
+        {
+            "title": "Coastal and Estuarine Morphodynamics",
+            "journal_conference": "Academic Publication",
+            "year": "N/A"
+        },
+        {
+            "title": "2011, Beijing, pp. 879-889",
+            "journal_conference": "Academic Publication",
+            "year": "2011"
+        },
+        {
+            "title": "\u201cFlow separation over backward facing step with",
+            "journal_conference": "Academic Publication",
+            "year": "2012"
+        },
+        {
+            "title": "\u201cTime variation of maximum equilibrium scour depth around",
+            "journal_conference": "Academic Publication",
+            "year": "2013"
+        },
+        {
+            "title": "submerged structures.\u201d Workshop on Indian Water Management in 21st Century and",
+            "journal_conference": "Academic Publication",
+            "year": "N/A"
+        },
+        {
+            "title": "Symposium on Sustainable Infrastructure Development",
+            "journal_conference": "Academic Publication",
+            "year": "2013"
+        }
+    ],
+    "research_guidance": [],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "English"
+    ],
+    "extracurricular_activities": [
+        "Committee",
+        "Committees"
+    ],
+    "subject_expertise": [],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 50,
+    "research_guidance_count": 0,
+    "confidence_score": 0.45,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"100%\", \"publication_accuracy\": \"81%\", \"invalid_records_removed\": 11, \"confidence_score\": 0.45, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\", \"Publication: Rejected non-publication line: 'Member of Professional / Technical Commi...'\", \"Publication: Rejected non-publication line: '1. Member, Committee on assessment of wa...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Sediment Research, Vol. 19, No. 3, pp. 2...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'to abrupt changes from smooth to rough b...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'No. 1, pp. 59-69....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Vol. 1, No. 2, pp. 110-117....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Submitted (under review)....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Submitted (under review)....'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'Environment, ICAFMIE-06, ISI, Kolkata, p...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'transitions.\\u201d International Congress on ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'IIT Hyderabad, pp. 1-9....'\"]}",
+    "id": 29,
+    "original_filename": "iit_1382372862.pdf"
+}

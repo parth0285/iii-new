@@ -1,0 +1,70 @@
+{
+    "candidate_name": null,
+    "email": "dheerajb@cse.iitd.ernet.in",
+    "phone": "+911126596005",
+    "location": "",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "C",
+        "Linux",
+        "Teaching"
+    ],
+    "education": [
+        {
+            "degree": "PhD",
+            "institution": "Indian Institute of Technology Delhi India",
+            "passing_year": "1996",
+            "gpa": "N/A"
+        },
+        {
+            "degree": "MS",
+            "institution": "Indian Institute of Technology Delhi India",
+            "passing_year": "1990",
+            "gpa": "N/A"
+        }
+    ],
+    "experience": [],
+    "publications": [
+        {
+            "title": "International Workshop on Databases in Networked Information Systems (DNIS 2005), Japan",
+            "journal_conference": "Academic Publication",
+            "year": "2005"
+        },
+        {
+            "title": "seismic migration on a computing cluster",
+            "journal_conference": "Academic Publication",
+            "year": "2005"
+        },
+        {
+            "title": "chapter in \u201cHigh performance computing: Paradigm and Infrastructure\u201d, John Wiley & Sons",
+            "journal_conference": "Academic Publication",
+            "year": "2005"
+        }
+    ],
+    "research_guidance": [],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "English"
+    ],
+    "extracurricular_activities": [
+        "Committee",
+        "Sports"
+    ],
+    "subject_expertise": [
+        "Algorithms",
+        "Computer Engineering"
+    ],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 3,
+    "research_guidance_count": 0,
+    "confidence_score": 0.61,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"100%\", \"experience_accuracy\": \"100%\", \"publication_accuracy\": \"42%\", \"invalid_records_removed\": 4, \"confidence_score\": 0.61, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"Publication: Rejected publication missing both Year and Journal/Conference: '1. D. Bhardwaj and M. Sinha, GridFS:  En...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '2. S. Yerneni, S. Phadke., D. Bhardwaj, ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '3. D. Bhardwaj, \\u201cApplication I/O on a Pa...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '1. D. Bhardwaj , S. Yerneni, S. Chakrabo...'\"]}",
+    "id": 31,
+    "original_filename": "resume_db.pdf"
+}

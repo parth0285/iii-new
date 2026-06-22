@@ -1,0 +1,81 @@
+{
+    "candidate_name": null,
+    "email": "kavitha_donepudi@yahoo.com",
+    "phone": "+919441309716",
+    "location": "Vijayawada Krishna dt, Andhra Pradesh",
+    "linkedin": "",
+    "github": "",
+    "graduate": true,
+    "post_graduate": true,
+    "phd": true,
+    "skills": [
+        "C",
+        "Cloud Computing",
+        "Computer Vision",
+        "Database Management",
+        "Deep Learning",
+        "Hadoop",
+        "Machine Learning",
+        "Matlab",
+        "Oracle",
+        "Project Management"
+    ],
+    "education": [],
+    "experience": [],
+    "publications": [
+        {
+            "title": "Mining in a Single Graph\u201d in  National Conference on Recent Advances in",
+            "journal_conference": "Conference",
+            "year": "N/A"
+        },
+        {
+            "title": "Modeling Expert Systems(RAMES),held during 26-28 June,2018 at Department",
+            "journal_conference": "Academic Publication",
+            "year": "2018"
+        }
+    ],
+    "research_guidance": [
+        {
+            "degree_level": "M.Tech",
+            "student_count": 2018,
+            "details": "Guided 2018 M.Tech students/projects."
+        }
+    ],
+    "projects": [],
+    "certifications": [],
+    "languages": [
+        "(D.Kavitha)",
+        "Andhra Pradesh",
+        "English",
+        "Hindi",
+        "Indian",
+        "Krishna Dt",
+        "Nationality:",
+        "Ramavarappadu",
+        "Telugu",
+        "Vijayawada"
+    ],
+    "extracurricular_activities": [
+        "Committee",
+        "Committees",
+        "Coordinator"
+    ],
+    "subject_expertise": [
+        "Algorithms",
+        "Cloud Computing",
+        "Computer \nEngineering",
+        "Data Mining",
+        "Data Structures",
+        "Deep Learning",
+        "Machine Learning",
+        "Software \nEngineering"
+    ],
+    "total_experience_years": 0.0,
+    "teaching_experience_years": 0.0,
+    "publication_count": 2,
+    "research_guidance_count": 2018,
+    "confidence_score": 0.12,
+    "evaluation_report": "{\"candidate_name_accuracy\": \"0%\", \"education_accuracy\": \"0%\", \"experience_accuracy\": \"0%\", \"publication_accuracy\": \"50%\", \"invalid_records_removed\": 3, \"confidence_score\": 0.12, \"failure_reasons\": [\"Candidate name not found or below confidence threshold (0.8)\", \"No education records extracted\", \"Experience: Invalid start date 'Dec 3rd, 2004' in line: '\\uf0b7 Worked as Assistant professor from Dec...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: '\\uf0b7 Presented \\u201cCandidate Generation using ...'\", \"Publication: Rejected publication missing both Year and Journal/Conference: 'of CSE, National Institute of Technology...'\"]}",
+    "id": 26,
+    "original_filename": "INF010008.pdf"
+}
